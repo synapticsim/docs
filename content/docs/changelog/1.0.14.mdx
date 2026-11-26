@@ -26,6 +26,7 @@ upcoming: true
 
     <Fixed>Weird artifacting when displays are not set to full brightness [^1]</Fixed>
     <Fixed>Weird artifacting on the terrain map image when zooming in</Fixed>
+    <Fixed>CTP showing old pages when cycling through brightness settings</Fixed>
     <Fixed>`GS` mode should enable `A/C TRK` mode on the VSD</Fixed>
     <Fixed>Stepping barometer from `STD` should snap to nearest value [^2]</Fixed>
     <Fixed>EICAS N1 should display in cyan when manual thrust mode is enabled</Fixed>
@@ -43,10 +44,12 @@ upcoming: true
     <Fixed>ECL free text items should trigger follow-on checklists</Fixed>
     <Fixed>ND `PLAN` mode should stay within latitude limits when zooming out or using `CENTER MAP` in the polar region</Fixed>
     <Fixed>Creating a `L/L` temporary fix in the polar region on the ND sometimes shows `SNaN°00NaN WNaN°00NaN`</Fixed>
-    <Fixed>Terrain server crashes when VSD terrain is enabled, the flight plan contains holds, and VNAV has not been computed yet</Fixed>
+    <Fixed>Terrain server crashes when VSD terrain is enabled, the flight plan contains holds, and VNAV has not been computed</Fixed>
     <Fixed>Holds defined by time should keep their leg time when the hold speed changes [^4]</Fixed>
     <Fixed>FMS TOC distances up to 2.5 NM too far along the route</Fixed>
     <Fixed>FMS accelerates to climb speed after first altitude constraint instead of above acceleration altitude</Fixed>
+    <Fixed>Nosewheel is turned to the right on initial load before systems have run</Fixed>
+    <Fixed>Show `SYNC` on EICAS even if engine N1 is already synchronized</Fixed>
 </ChangelogList>
 
 
