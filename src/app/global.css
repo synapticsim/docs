@@ -81,6 +81,12 @@ img {
     margin: 0;
 }
 
+/* fumadocs' typography sets <strong> to 500, which is nearly indistinguishable
+   from 400 body text in Plus Jakarta Sans */
+.prose strong {
+    font-weight: 600;
+}
+
 /* footnotes sit at the end of a changelog entry — keep them quiet */
 .footnotes {
     margin-top: 3rem;
